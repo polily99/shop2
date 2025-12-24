@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../progect/css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Shopping</title>
+
+</head>
+<body>
+   
+
+    <header>
+    
+        <nav class="py-2" style="background:#1e2a64; width: 100%;">
+        
+            <div class="d-flex justify-content-between px-5 " id="navbar">
+                <div class="btn-group" id="btns" >
+                  <a href="../progect/index2.html" class="btn btn-outline-light btn-sm enter">ثبت‌نام</a>
+                  <a href="../progect/index3.html" class="btn btn-light btn-sm enter">ورود</a>  
+                  <span class="text-white mx-3" id="fast">خرید آسان — تحویل سریع</span>
+                </div>
+                  <span class="text-white fw-bold px-5" >فروشکده</span>
+            </div>
+   
+        </nav>
+    </header>  
+    <main>
+      <div class="container-fluid">   
+         <div class="intro">
+            <div class="container">
+                <div class="intro-text">
+                    <h4>فروشگاه نمونه- نشان دهید چه چیزی می فروشید</h4>
+                    <p>این پروژه فقط با CSS, HTML , Bootstrap ساخته شده - سه حالت نمایش:  Flex(Flexbox), Grid(CSS Grid) و  Responsive <br>(Bootstrap grid)</p>
+                </div>
+                <div class="intro-btn">
+                    <a class="special">پیشنهاد ویژه</a>
+                    <a href="#grid" class="btn shadow-sm">Grid</a>
+                    <a href="#flex" class="btn shadow-sm">Flex</a>
+                    <a href="#responsive" class="btn shadow-sm">Responsive</a>
+                </div>
+            </div>
+         </div>
+      
+         <div class="container my-5">
+            <div class="grid-container">
+                <div class="filters" dir="rtl">
+                    <div class="card p-3 shadow-sm">
+                        <h5 class="mb-4">فیلترها</h5>
+                        <label class="form-label">دسته</label>
+                        <select class="form-select mb-3">
+                            <option selected>همه</option>
+                            <option value="1">الکترونیک</option>
+                            <option value="2">مد و پوشاک</option>
+                            <option value="3">خانه و آشپزخانه</option>
+                        </select>
+                        <label class="form-label">قیمت</label>
+                        <input type="range" class="form-range mb-3">
+                        <button class="btn w-100 mb-2 border border-secondary" id="action">اعمال</button>
+                        <button class="btn btn-secondary w-100">ریست</button>
+                    </div>
+                </div>
+        
+            <div class="products">
+                <h4 class="fw-bold mb-3" id="grid">Grid — CSS layout</h4>
+                <div class="product-grid">
+                
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/head4.jpg" alt="هدفون بلوتوث مدل x1">
+                        <div class="card-body">
+                            <h6>هدفون بلوتوث مدل x1</h6>
+                            <p class="text-muted small">کیفیت صدای عالی، شارژدهی 30 ساعت</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">1.390.000</h4>
+                                <button class="btn btn-warning btn-sm">پرفروش</button>
+                            </div>
+                            <p>ارسال رایگان برای سفارش بالای 1.500.000</p>
+                        </div>
+                    </div>
+
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/desing1.jpg" alt="کتاب آموزش طراحی">
+                        <div class="card-body">
+                            <h6>کتاب آموزش طاحی</h6>
+                            <p class="text-muted small">منتشر 2024- نویسنده: ف.</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">120.000 تومان</h4>
+                                <button class="btn btn-sm">در انبار</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/watch1.jpg" alt="ساعت هوشمند سری Z">
+                        <div class="card-body">
+                            <h6>ساعت هوشمند سری Z</h6>
+                            <p class="text-muted small">نمایشگر آمولد، ضد آب</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">2.100.000</h4>
+                                <button class="btn btn-success btn-sm">جدید</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/laptop2.jpg" alt="کیف لپتاپ 15 اینچ">
+                        <div class="card-body">
+                            <h6>کیف لپتاپ 15 اینچ</h6>
+                            <p class="text-muted small">جایگاه‌های متعدد، سبک</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">540.000</h4>
+                                <button class="btn btn-sm">ارسال فوری</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/sneakers.jpg" alt="کفش اسپرت مدل R">
+                        <div class="card-body">
+                            <h6>کفش اسپرت مدل R</h6>
+                            <p class="text-muted small">سبک و راحت</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">980.000</h4>
+                                <button class="btn btn-sm">موجود</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card product-card shadow-sm">
+                        <img src="../progect/img/mug.jpg" alt="ماگ سرامیکی">
+                        <div class="card-body">
+                            <h6>ماگ سرامیکی — طرح مینیمال</h6>
+                            <p class="text-muted small">ظرفیت 350 میلی‌لیتر</p>
+                            <div class="price">
+                                <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">45.000</h4>
+                                <button class="btn btn-sm">ارسال 2-3 روزه</button>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+           
+            </div>
+
+            <div class="products second-products">
+                <div class="second-products-wrapper" id="flex">
+                    <h4 class="fw-bold mb-3" id="heading">Flex-Flexbox layout</h4>
+                    <div class="product-grid" dir="">
+                    
+                        <div class="card product-card first-card shadow-sm">
+                            <img src="../progect/img/cable.jpg" alt="کابل شارژ سریع">
+                            <div class="card-body">
+                                <h6>کابل شارژ سریع</h6>
+                                <p class="text-muted small"> طول 15 متر</p>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">35.000</h4>
+                                    <button class="btn border border-secondary btn-sm">مشاهده</button>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="card product-card shadow-sm">
+                            <img src="../progect/img/camera.jpg" alt=" دوربین اکشن">
+                            <div class="card-body">
+                                <h6> دوربین اکشن</h6>
+                                <p class="text-muted small">4Kو ضد آب</p>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">3.990.000</h4>
+                                    <button class="btn btn-sm border border-secondary">مشاهده</button>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="card product-card shadow-sm">
+                            <img src="../progect/img/led.jpg" alt=" لامپ رومیزی LED">
+                            <div class="card-body">
+                                <h6> لامپ رومیزی LED</h6>
+                                <p class="text-muted small"> نور قابل تنظیم</p>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">220.000</h4>
+                                    <button class="btn btn-border border-secondary btn-sm">مشاهده</button>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    </div>
+             
+                </div>
+            </div>
+            <div class="products third-products">
+                <div class="third-products-wrapper mb-1" id="responsive">
+                    <h4 class="fw-bold mb-3" id="heading">Responsive- Bootstrap grid</h4>
+                    <div class="product-grid" dir="">
+                
+                        <div class="card product-card first-card shadow-sm">
+                            <img src="../progect/img/lamp.jpg" alt="لامپ هوشمند">
+                            <div class="card-body">
+                                <h6>لامپ هوشمند</h6>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">125.000</h4>
+                                    <button class="btn border border-secondary btn-sm">خرید</button>
+                                </div>
+                        </div>
+                    </div>
+
+                        <div class="card product-card shadow-sm">
+                            <img src="../progect/img/power.jpg" alt="پاوربانک 2000">
+                            <div class="card-body">
+                                <h6> پاوربانک 2000</h6>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">420.000</h4>
+                                    <button class="btn btn-sm border border-secondary">خرید</button>
+                                </div>
+                            </div>
+                        </div>
+
+               
+                        <div class="card product-card shadow-sm">
+                            <img src="../progect/img/band.jpg" alt=" بند ساعت سیلیکونی">
+                            <div class="card-body">
+                                <h6> بند ساعت سیلیکونی</h6>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">48.000</h4>
+                                    <button class="btn btn-border border-secondary btn-sm">خرید</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card product-card shadow-sm ">
+                            <img src="../progect/img/case2.jpg" alt="  کاور گوشی شفاف">
+                            <div class="card-body">
+                                <h6>  کاور گوشی شفاف</h6>
+                                <div class="price">
+                                    <h4 class="fs-6 fw-bold" style="color: rgb(2, 2, 100);">19.000</h4>
+                                    <button class="btn btn-border border-secondary btn-sm">خرید</button>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+             
+              </div>    
+
+            </div>
+            
+        </div>
+           
+      </div>
+
+
+        
+    </main>
+    <footer>
+        <div class="container mt-5 " id="footer">
+            <div id="footer2">
+                <h6>فروشکده</h6>
+                <p class="text-muted">کپی رایت Ⓒ همه حقوق محفظ است.</p>
+            </div>
+                <p>طراحی شده با ❤️ - فقط  Bootstrap , HTML, CSS</p>
+
+        </div>
+    </footer>
+    
+</body>
+</html>
